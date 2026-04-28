@@ -1,0 +1,97 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Krona+One&display=swap');
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: black;
+    color: white;
+     font-family: "Krona One", sans-serif;
+}
+
+.login-container {
+    text-align: center;
+    padding: 40px 20px;
+    min-height: 100vh;
+}
+
+.logo-area {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.logo-login {
+    width: 60px;
+    margin-bottom: 10px;
+}
+
+.red {
+    color: red;
+}
+
+.subtitulo {
+    font-size: 10px;
+    margin: 20px 0 30px;
+}
+
+.form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.campo {
+    margin: 10px 0;
+    text-align: left;
+}
+
+.campo label {
+    font-size: 10px;
+}
+
+.campo input {
+    width: 250px;
+    padding: 6px;
+    border-radius: 10px;
+    border: none;
+    background-color: #ddd;
+    display: block;
+    margin-top: 5px;
+}
+
+.btn {
+    margin-top: 25px;
+    background-color: red;
+    color: black;
+    border: none;
+    padding: 10px 30px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.rodape-login {
+    margin-top: 60px;
+}
+
+.rodape-login p {
+    font-size: 10px;
+}
+ 
+@media (max-width: 600px) {
+
+    .logo-login {
+        width: 50px;
+    }
+
+    .campo input {
+        width: 80%;
+    }
+
+    .subtitulo {
+        font-size: 9px;
+    }
+}

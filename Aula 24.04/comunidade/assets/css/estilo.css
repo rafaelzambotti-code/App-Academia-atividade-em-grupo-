@@ -1,0 +1,148 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Krona+One&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Krona One", sans-serif;
+    background-color: #000;
+    color: white;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo img {
+    width: 30px;
+}
+
+.navbar nav {
+    display: flex;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 14px;
+}
+
+.container {
+    text-align: center;
+    margin-top: 50px;
+    padding: 0 20px;
+}
+
+h1 {
+    color: red;
+    font-size: 20px;
+    margin-bottom: 30px;
+}
+
+.sub {
+    margin-bottom: 20px;
+    font-size: 12px;
+}
+
+.card {
+    background-color: #ddd;
+    color: black;
+    width: 400px;
+    margin: 10px auto;
+    padding: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 15px;
+}
+
+.card img {
+    width: 20px;
+}
+
+h2 {
+    color: red;
+    margin-top: 40px;
+}
+
+.forca {
+    color: red;
+    font-size: 12px;
+    margin-bottom: 30px;
+}
+
+.botoes button {
+    background-color: red;
+    color: black;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 20px;
+    margin: 10px;
+    cursor: pointer;
+}
+
+footer {
+    background-color: red;
+    color: black;
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    margin-top: 60px;
+    flex-wrap: wrap;
+}
+
+@media (max-width: 600px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .navbar nav {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .navbar a {
+        margin: 5px 0;
+    }
+
+    h1 {
+        font-size: 16px;
+    }
+
+    .card {
+        width: 100%;
+        font-size: 12px;
+    }
+
+    .botoes {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .botoes button {
+        width: 80%;
+    }
+
+    footer {
+        flex-direction: column;
+        text-align: center;
+        gap: 10px;
+    }
+}
